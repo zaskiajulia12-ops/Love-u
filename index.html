@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Untuk Zara ❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#ff9eb5,#ffc3d1);
+    text-align:center;
+    color:white;
+    overflow-x:hidden;
+}
+
+.container{
+    padding:40px;
+    max-width:800px;
+    margin:auto;
+}
+
+h1{
+    font-size:48px;
+}
+
+p{
+    font-size:20px;
+    line-height:1.7;
+}
+
+.video{
+    margin-top:40px;
+}
+
+/* animasi hati */
+.heart{
+    position:fixed;
+    top:-10px;
+    color:#ff2e63;
+    animation:fall linear forwards;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh);
+    }
+}
+
+/* efek muncul */
+.fade{
+    opacity:0;
+    animation:fadeIn 3s forwards;
+}
+
+@keyframes fadeIn{
+    to{opacity:1;}
+}
+
+button{
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:25px;
+    background:#ff2e63;
+    color:white;
+    cursor:pointer;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container fade">
+
+<h1>Untuk Zara 💗</h1>
+
+<p>
+Zara… mungkin kita pernah berjalan di arah yang berbeda.
+Mungkin ada kata yang salah dan sikap yang kurang mengerti.
+</p>
+
+<p>
+Tapi satu hal yang tidak pernah berubah,
+perasaanku selalu kembali ke kamu.
+</p>
+
+<p>
+Aku tidak ingin kembali hanya untuk mengulang masa lalu,
+aku ingin kembali untuk memperbaiki semuanya bersamamu.
+</p>
+
+<p>
+Karena bagiku kamu bukan hanya seseorang dari masa lalu.
+Kamu adalah perempuan yang ingin kujadikan
+<b>yang terakhir</b> dalam hidupku.
+</p>
+
+<h2>Zara, maukah kamu kembali? ❤️</h2>
+
+<p>
+Aku ingin suatu hari nanti memanggilmu bukan lagi sebagai mantan,
+tetapi sebagai <b>istriku</b>.
+</p>
+
+<button onclick="alert('Aku masih menunggumu, Zara ❤️')">
+Klik jika kamu membaca ini
+</button>
+
+<div class="video">
+<h2>Video Untukmu 🎬</h2>
+
+<iframe width="560" height="315"
+src="https://www.youtube.com/embed/2Vv-BfVoq4g"
+title="Romantic Video"
+frameborder="0"
+allow="autoplay; encrypted-media"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</div>
+
+<!-- musik romantis -->
+<audio autoplay loop>
+<source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function createHeart(){
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤";
+
+    heart.style.left = Math.random()*100 + "vw";
+    heart.style.fontSize = Math.random()*20 + 20 + "px";
+    heart.style.animationDuration = (Math.random()*3+3) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },6000);
+}
+
+setInterval(createHeart,300);
+</script>
+
+</body>
+</html>
